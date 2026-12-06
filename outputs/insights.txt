@@ -1,62 +1,67 @@
-Rows loaded: 5025
-Duplicates removed: 25
-Rows after cleaning: 5000
+Rows loaded: 9994
+Duplicates removed: 0
+Rows after cleaning: 9994
 
 Revenue and YoY growth:
- Year   revenue   profit  yoy_growth_pct
- 2021 1026187.0  96687.0             NaN
- 2022 1121067.0  82265.0             9.2
- 2023 1471769.0 124277.0            31.3
- 2024 1773655.0 163793.0            20.5
+ Year  revenue  profit  yoy_growth_pct
+ 2014 484247.0 49544.0             NaN
+ 2015 470533.0 61619.0            -2.8
+ 2016 609206.0 81795.0            29.5
+ 2017 733215.0 93439.0            20.4
 
 Profit by sub-category:
-       Category sub_category   revenue   profit  margin_pct
-     Technology      Copiers 1827865.0 399279.0        21.8
-     Technology       Phones  334531.0  30438.0         9.1
-     Technology  Accessories   78634.0  12254.0        15.6
-      Furniture       Chairs  376779.0  11730.0         3.1
-      Furniture  Furnishings   88341.0  11680.0        13.2
-Office Supplies        Paper   34585.0  10497.0        30.4
-Office Supplies      Binders   40979.0   8688.0        21.2
-Office Supplies          Art   27005.0   4765.0        17.6
-      Furniture    Bookcases  448118.0   4581.0         1.0
-Office Supplies      Storage  132513.0   3451.0         2.6
-     Technology     Machines 1272033.0  -3128.0        -0.2
-      Furniture       Tables  731294.0 -27213.0        -3.7
+       Category sub_category  revenue   profit  margin_pct
+     Technology      Copiers 149528.0  55618.0        37.2
+     Technology       Phones 330007.0  44516.0        13.5
+     Technology  Accessories 167380.0  41937.0        25.1
+Office Supplies        Paper  78479.0  34054.0        43.4
+Office Supplies      Binders 203413.0  30222.0        14.9
+      Furniture       Chairs 328449.0  26590.0         8.1
+Office Supplies      Storage 223844.0  21279.0         9.5
+Office Supplies   Appliances 107532.0  18138.0        16.9
+      Furniture  Furnishings  91705.0  13059.0        14.2
+Office Supplies    Envelopes  16476.0   6964.0        42.3
+Office Supplies          Art  27119.0   6528.0        24.1
+Office Supplies       Labels  12486.0   5546.0        44.4
+     Technology     Machines 189239.0   3385.0         1.8
+Office Supplies    Fasteners   3024.0    950.0        31.4
+Office Supplies     Supplies  46674.0  -1189.0        -2.5
+      Furniture    Bookcases 114880.0  -3473.0        -3.0
+      Furniture       Tables 206966.0 -17725.0        -8.6
 
 Discount vs profit:
-discount_band  orders   profit  margin_pct
-           0%    2221 501702.0        17.3
-        1-20%    1544  76043.0         4.9
-       21-30%     538 -32245.0        -6.7
-    Above 30%     697 -78478.0       -17.0
+discount_band  orders    profit  margin_pct
+           0%    4798  320988.0        29.5
+        1-20%    3803  100785.0        11.9
+       21-30%     227  -10369.0       -10.0
+    Above 30%    1166 -125007.0       -48.2
 
 Region performance:
- Region   revenue   profit  margin_pct
-   West 1640889.0 141506.0         8.6
-Central 1384111.0 125533.0         9.1
-   East 1390574.0 125325.0         9.0
-  South  977104.0  74659.0         7.6
+ Region  revenue   profit  margin_pct
+   West 725458.0 108418.0        14.9
+   East 678781.0  91523.0        13.5
+  South 391722.0  46749.0        11.9
+Central 501240.0  39706.0         7.9
 
-Profitable-order model accuracy: 96.40%
+Profitable-order model accuracy: 94.10%
               precision    recall  f1-score   support
 
-        Loss       0.94      0.94      0.94       288
-      Profit       0.97      0.97      0.97       712
+        Loss       0.88      0.80      0.84       387
+      Profit       0.95      0.97      0.96      1612
 
-    accuracy                           0.96      1000
-   macro avg       0.96      0.96      0.96      1000
-weighted avg       0.96      0.96      0.96      1000
+    accuracy                           0.94      1999
+   macro avg       0.92      0.89      0.90      1999
+weighted avg       0.94      0.94      0.94      1999
 
 Top 5 features driving profitability:
-Discount                 0.597
-Sales                    0.141
-Quantity                 0.043
-Sub-Category_Machines    0.022
-Sub-Category_Paper       0.019
+Discount                0.540
+Sales                   0.185
+Quantity                0.063
+Sub-Category_Binders    0.028
+Sub-Category_Tables     0.019
 
 KEY FINDINGS
-- Copiers is the most profitable sub-category (21.8% margin).
-- Tables earns the lowest profit (-3.7% margin).
-- Orders with discounts above 30% have a -17.0% margin versus 17.3% with no discount.
+- Copiers is the most profitable sub-category (37.2% margin).
+- Tables earns the lowest profit (-8.6% margin).
+- Orders with discounts above 30% have a -48.2% margin versus 29.5% with no discount.
 - West is the most profitable region.
